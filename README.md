@@ -1,2 +1,2 @@
 # Machine-Learning-and-AI
-A collection of Python programs, coding practice, data analysis exercises, and machine learning projects to improve programming skills and explore practical concepts.
+This repository contains Python programming practice, data analysis exercises, and machine learning implementations. It includes hands-on work with Pandas, NumPy, data preprocessing, data cleaning, missing value handling, categorical encoding, data visualization, and predictive modeling using Scikit-learn. It also features practical projects such as Titanic Survival Prediction and Linear Regression-based House Price Prediction, focusing on learning and applying core concepts through coding.
