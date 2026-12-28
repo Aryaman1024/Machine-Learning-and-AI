@@ -564,15 +564,6 @@ endsolid weeks
 
 </div>
 
-## GitHub Activity
-
-<div align="center">
-
-
-<img src="https://streak-stats.demolab.com?user=Aryaman1024&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
 ## What’s Next
 
 Deeper work in AI, Machine Learning, Deep Learning and Data Science through more practical projects.
