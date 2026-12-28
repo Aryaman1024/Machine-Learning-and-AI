@@ -1,7 +1,9 @@
 # 🤖 Machine Learning & AI
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-AI-blueviolet?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-AI-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-Python-blue?style=for-the-badge](https://img.shields.io/badge/Language-Python-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Machine%20Learning-success?style=for-the-badge](https://img.shields.io/badge/Focus-Machine%20Learning-success?style=for-the-badge)" /> \</p>
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ## 👨‍💻 About This Repository
 
