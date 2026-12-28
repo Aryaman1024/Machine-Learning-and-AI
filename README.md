@@ -556,22 +556,50 @@ endfacet
 endsolid weeks
 ```
 
-## Tools
+## Tools & Technologies
+
+| Category | Tools | Used for |
+|---|---|---|
+| Language | Python | All implementations |
+| Data handling | NumPy, Pandas | Loading, cleaning and transforming data |
+| Visualization | Matplotlib, Seaborn | Exploring data and presenting results |
+| Machine Learning | Scikit-learn | Training, tuning and evaluating models |
+| Model persistence | Joblib, Pickle | Saving and reloading trained models |
+| Development | Jupyter, VS Code | Writing and running code |
+| Version control | Git, GitHub | Tracking and sharing work |
+
+## Skills Demonstrated
+
+| Area | Skills |
+|---|---|
+| Preprocessing | Missing values, encoding, scaling, train-test split |
+| Supervised learning | Regression and classification |
+| Unsupervised learning | K-Means clustering, PCA |
+| Evaluation | MSE, R², confusion matrix, cross-validation, Silhouette score |
+| Optimization | GridSearchCV and hyperparameter tuning |
+
+## GitHub Activity
 
 <div align="center">
 
-![Tools](https://skillicons.dev/icons?i=python,sklearn,vscode,git,github&theme=dark)
+
+<img src="https://streak-stats.demolab.com?user=Aryaman1024&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
 ## What’s Next
 
-Deeper work in AI, Machine Learning, Deep Learning and Data Science through more practical projects.
+- **Deep Learning:** move from classical algorithms to neural networks.
+- **Artificial Intelligence and Data Science:** explore new areas and techniques.
+- **Practical projects:** apply each new concept to a real problem.
 
 ---
 
 <div align="center">
 
+**Aryaman Raj**
+
+[GitHub Profile](https://github.com/Aryaman1024)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Aryaman1024&label=Repository%20Visitors&color=30363D&style=flat-square)
 
