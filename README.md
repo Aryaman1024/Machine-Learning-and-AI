@@ -32,54 +32,57 @@ flowchart LR
 
 ## Projects
 
-| Week | Project | Highlights | Code |
+| Week | Project | Type | Code |
 |:---:|---|---|:---:|
-| 01 | **Titanic Data Cleaning** | Missing values, encoding, visualization, export | [View](./Week-1/) |
-| 02 | **House Price Prediction** | Linear Regression, MSE, R², actual vs predicted | [View](./Week-2/) |
-| 03 | **Iris Flower Clustering** | K-Means (K=3), PCA, explained variance | [View](./Week-3/) |
-| 04 | **Customer Segmentation** | Elbow method, K-Means, Silhouette score | [View](./Week-4/) |
+| 01 | Titanic Data Cleaning | Data preprocessing | [View](./Week-1/) |
+| 02 | House Price Prediction | Regression | [View](./Week-2/) |
+| 03 | Iris Flower Clustering | Clustering | [View](./Week-3/) |
+| 04 | Customer Segmentation | Clustering (major project) | [View](./Week-4/) |
 
-<details>
-<summary><b>Week 1: ML Fundamentals & Data Preprocessing</b></summary>
+### 1. Titanic Survival Data Cleaning
 
-- Introduction to ML; supervised, unsupervised and reinforcement learning
-- Data cleaning and handling missing values
-- Label and one-hot encoding
-- Feature scaling and train-test split
+**Problem.** Raw data usually has gaps and text values that a model cannot use directly. This project turns the Titanic passenger dataset into a clean, model-ready file.
 
-</details>
+**Approach**
+1. Load and explore the dataset to find missing values and data types.
+2. Handle the missing values.
+3. Convert categorical columns to numbers using label and one-hot encoding.
+4. Visualize the data to understand it.
+5. Export the processed dataset.
 
-<details>
-<summary><b>Week 2: Regression & Classification</b></summary>
+**What it teaches.** A model is only as good as its input, so cleaning comes before training. Related concepts covered this week: feature scaling and train-test split.
 
-- Linear and Logistic Regression
-- Decision Tree, Random Forest, KNN
-- Practice: confusion matrix, accuracy, hyperparameter tuning
+### 2. House Price Prediction
 
-</details>
+**Problem.** Estimate the price of a house from its available features. Price is a continuous number, so this is a regression task.
 
-<details>
-<summary><b>Week 3: Unsupervised Learning & PCA</b></summary>
+**Approach**
+1. Prepare the features and target.
+2. Train a Linear Regression model.
+3. Predict house prices.
+4. Compare actual and predicted values.
 
-- K-Means clustering and the Elbow method
-- Principal Component Analysis and feature scaling
-- Model persistence with Joblib and Pickle
-- Cluster assignments compared with actual Iris labels
+**Evaluation.** Mean Squared Error (MSE) measures the average squared prediction error, where lower is better. R² shows how much of the variation in price the model explains, where closer to 1 is better.
 
-</details>
+**Also practised.** Logistic Regression, Decision Tree, Random Forest, KNN, confusion matrix, accuracy and hyperparameter tuning.
 
-<details>
-<summary><b>Week 4: Model Evaluation & Optimization</b></summary>
+### 3. Iris Flower Clustering
 
-- Cross-validation and GridSearchCV
-- Support Vector Machine (SVM)
-- Saving, loading and predicting on new data
+**Problem.** Check whether flowers can be grouped by their measurements without giving the model the species labels.
 
-</details>
+**Approach**
+1. Apply K-Means with K = 3.
+2. Visualize the clusters.
+3. Compare the cluster assignments with the actual Iris labels.
+4. Reduce the dimensions with PCA and analyze the explained variance.
 
-## Featured: Customer Segmentation
+**What it teaches.** Unsupervised learning finds structure on its own. PCA makes multi-feature data easier to plot while keeping as much variation as possible.
 
-**Objective:** identify meaningful customer groups from annual income and spending behaviour.
+### 4. Customer Segmentation (Major Project)
+
+**Problem.** Businesses serve customers better when they know which groups exist. This project groups customers by annual income and spending behaviour.
+
+**Pipeline**
 
 ```mermaid
 %%{init: {"theme":"neutral"}}%%
@@ -87,6 +90,22 @@ flowchart LR
     A[Load data] --> B[EDA] --> C[Preprocess & scale] --> D[Elbow method]
     D --> E[Train K-Means] --> F[Silhouette score] --> G[Visualize] --> H[Save model]
 ```
+
+**Key decisions**
+- **Scaling:** K-Means is distance based, so features are scaled to stop one from dominating.
+- **Number of clusters:** chosen with the Elbow method.
+- **Quality check:** the Silhouette score measures how well separated the clusters are.
+- **Reuse:** the trained model is saved for later use.
+
+**Use.** Segments like these can guide targeted marketing and offers.
+
+**Week 4 practice.** Cross-validation, GridSearchCV, SVM, and saving and loading models with Joblib for predictions on new data.
+
+## Getting Started
+
+1. Download or clone this repository.
+2. Install the libraries: `pip install numpy pandas matplotlib seaborn scikit-learn jupyter`
+3. Open a week’s folder and run its notebook or script.
 
 ## Charts
 
@@ -549,8 +568,6 @@ endsolid weeks
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aryaman1024&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryaman1024&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Aryaman1024&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 
