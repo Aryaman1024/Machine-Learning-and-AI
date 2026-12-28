@@ -131,13 +131,14 @@ pie showData
 
 | Category | Tools | Used for |
 |---|---|---|
-| Language | Python | All implementations |
-| Data handling | NumPy, Pandas | Loading, cleaning and transforming data |
-| Visualization | Matplotlib, Seaborn | Exploring data and presenting results |
-| Machine Learning | Scikit-learn | Training, tuning and evaluating models |
+| Language | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="22" height="22" alt="" align="center"/> Python | All implementations |
+| Data handling | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="22" height="22" alt="" align="center"/> NumPy<br/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="22" height="22" alt="" align="center"/> Pandas | Loading, cleaning and transforming data |
+| Visualization | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" width="22" height="22" alt="" align="center"/> Matplotlib<br/>Seaborn | Exploring data and presenting results |
+| Machine Learning | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="22" height="22" alt="" align="center"/> Scikit-learn | Training, tuning and evaluating models |
 | Model persistence | Joblib, Pickle | Saving and reloading trained models |
-| Development | Jupyter, VS Code | Writing and running code |
-| Version control | Git, GitHub | Tracking and sharing work |
+| Development | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" width="22" height="22" alt="" align="center"/> Jupyter<br/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" width="22" height="22" alt="" align="center"/> VS Code | Writing and running code |
+| Version control | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="22" height="22" alt="" align="center"/> Git<br/><img src="https://skillicons.dev/icons?i=github" width="22" height="22" alt="" align="center"/> GitHub | Tracking and sharing work |
+
 
 ## Skills Demonstrated
 
