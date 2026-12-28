@@ -1,218 +1,568 @@
-# 🤖 Machine Learning & AI
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=false&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Turning+Data+into+Insights;Learning+by+Building+%26+Experimenting)
+<img src="./assets/header.svg" alt="Machine Learning &amp; AI" width="100%"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Turning+Data+into+Insights;Learning+by+Building+%26+Experimenting)](#-learning-roadmap)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+[**Week 1**](./Week-1/) • [**Week 2**](./Week-2/) • [**Week 3**](./Week-3/) • [**Week 4**](./Week-4/)
+
+</div>
 
 ---
 
-## 👨‍💻 About This Repository
+## 👨‍💻 About
 
-Welcome to my **Machine Learning & AI Repository!**
+Hands-on implementations, experiments and projects in Artificial Intelligence, Machine Learning and Data Science. The approach is simple: **learn the concept, implement the algorithm, experiment with data, build a practical solution.**
 
-This repository showcases my hands-on implementations, coding practice, experiments, and practical projects in Artificial Intelligence, Machine Learning, and Data Science.
+## 🧭 Learning Roadmap
 
-My approach is simple: **Learn the concepts, implement the algorithms, experiment with data, and build practical solutions.**
+```mermaid
+flowchart LR
+    A["Week 1<br/>Preprocessing"] --> B["Week 2<br/>Regression & Classification"]
+    B --> C["Week 3<br/>Clustering & PCA"]
+    C --> D["Week 4<br/>Evaluation & Optimization"]
+    classDef s fill:#1f6feb,stroke:#79c0ff,color:#fff
+    class A,B,C,D s
+```
 
-Here you'll find my exploration of machine learning algorithms, data preprocessing techniques, predictive models, clustering methods, and complete ML workflows.
+## 🚀 Projects
 
----
+| Week | Project | Highlights | Code |
+|:---:|---|---|:---:|
+| 01 | **Titanic Data Cleaning** | Missing values, encoding, visualization, export | [📁](./Week-1/) |
+| 02 | **House Price Prediction** | Linear Regression, MSE, R², actual vs predicted | [📁](./Week-2/) |
+| 03 | **Iris Flower Clustering** | K-Means (K=3), PCA, explained variance | [📁](./Week-3/) |
+| 04 | ⭐ **Customer Segmentation** | Elbow method, K-Means, Silhouette score | [📁](./Week-4/) |
 
-## 🧭 Repository Navigation
+<details>
+<summary><b>📘 Week 1: ML Fundamentals & Data Preprocessing</b></summary>
 
-| Section | Description |
-|---|---|
-| [Week 1](./Week-1/) | ML Fundamentals & Data Preprocessing |
-| [Week 2](./Week-2/) | Regression & Classification |
-| [Week 3](./Week-3/) | Unsupervised Learning & PCA |
-| [Week 4](./Week-4/) | Model Evaluation & Optimization |
+- Introduction to ML; supervised, unsupervised and reinforcement learning
+- Data cleaning and handling missing values
+- Label and one-hot encoding
+- Feature scaling and train-test split
 
----
+</details>
 
-## 🚀 Projects & Practical Implementations
+<details>
+<summary><b>📗 Week 2: Regression & Classification</b></summary>
 
-### 🔹 Week 01 — ML Fundamentals & Data Preprocessing
+- Linear and Logistic Regression
+- Decision Tree, Random Forest, KNN
+- Practice: confusion matrix, accuracy, hyperparameter tuning
 
-**Exploring the foundations of Machine Learning and preparing raw datasets for analysis.**
+</details>
 
-**Concepts & Techniques**
-- Introduction to Machine Learning.
-- Supervised, Unsupervised and Reinforcement Learning.
-- Data Cleaning and Preprocessing.
-- Handling Missing Values.
-- Label Encoding and One-Hot Encoding.
-- Feature Scaling and Train-Test Split.
+<details>
+<summary><b>📙 Week 3: Unsupervised Learning & PCA</b></summary>
 
-**Mini Project — Titanic Survival Data Cleaning**
+- K-Means clustering and the Elbow method
+- Principal Component Analysis and feature scaling
+- Model persistence with Joblib and Pickle
+- Cluster assignments compared with actual Iris labels
 
-- Cleaning and preprocessing the Titanic dataset.
-- Handling missing values.
-- Encoding categorical variables.
-- Exploring and visualizing data.
-- Exporting the processed dataset.
+</details>
 
-[📁 Explore Week 1 →](./Week-1/)
+<details>
+<summary><b>📕 Week 4: Model Evaluation & Optimization</b></summary>
 
----
+- Cross-validation and GridSearchCV
+- Support Vector Machine (SVM)
+- Saving, loading and predicting on new data
 
-### 🔹 Week 02 — Regression & Classification
+</details>
 
-**Building predictive models and understanding supervised learning algorithms.**
+## ⭐ Featured: Customer Segmentation
 
-**Algorithms Explored**
-- Linear Regression.
-- Logistic Regression.
-- Decision Tree Classifier.
-- Random Forest.
-- K-Nearest Neighbors (KNN).
+**Objective:** identify meaningful customer groups from annual income and spending behaviour.
 
-**Mini Project — House Price Prediction**
+```mermaid
+flowchart LR
+    A[Load data] --> B[EDA] --> C[Preprocess & scale] --> D[Elbow method]
+    D --> E[Train K-Means] --> F[Silhouette score] --> G[Visualize] --> H[Save model]
+```
 
-- Building a Linear Regression model.
-- Training the model using available features.
-- Predicting house prices.
-- Evaluating performance using MSE and R² Score.
-- Comparing actual and predicted values.
+## 📈 Charts
 
-**Additional Practice:** Classification, confusion matrix, model accuracy and hyperparameter tuning.
+```mermaid
+xychart-beta
+    title "Core topics per week"
+    x-axis ["Week 1", "Week 2", "Week 3", "Week 4"]
+    y-axis "Topics" 0 --> 8
+    bar [6, 5, 5, 5]
+```
 
-[📁 Explore Week 2 →](./Week-2/)
+```mermaid
+pie showData
+    title Algorithms explored, by type
+    "Supervised" : 6
+    "Unsupervised" : 1
+    "Dimensionality reduction" : 1
+```
 
----
+## 🧊 3D View
 
-### 🔹 Week 03 — Unsupervised Learning & Dimensionality Reduction
+Drag to rotate. The four towers show topics covered in Weeks 1 to 4.
 
-**Discovering hidden patterns in data using clustering and dimensionality reduction.**
+```stl
+solid weeks
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 0 0 2
+vertex 0 30 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 0 30 2
+vertex 0 30 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 90 0 0
+vertex 90 30 0
+vertex 90 30 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 90 0 0
+vertex 90 30 2
+vertex 90 0 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 90 0 0
+vertex 90 0 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 90 0 2
+vertex 0 0 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 30 0
+vertex 0 30 2
+vertex 90 30 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 30 0
+vertex 90 30 2
+vertex 90 30 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 0 30 0
+vertex 90 30 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 90 30 0
+vertex 90 0 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 2
+vertex 90 0 2
+vertex 90 30 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 2
+vertex 90 30 2
+vertex 0 30 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 2
+vertex 6 7 38
+vertex 6 23 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 2
+vertex 6 23 38
+vertex 6 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 20 7 2
+vertex 20 23 2
+vertex 20 23 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 20 7 2
+vertex 20 23 38
+vertex 20 7 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 2
+vertex 20 7 2
+vertex 20 7 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 2
+vertex 20 7 38
+vertex 6 7 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 23 2
+vertex 6 23 38
+vertex 20 23 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 23 2
+vertex 20 23 38
+vertex 20 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 2
+vertex 6 23 2
+vertex 20 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 2
+vertex 20 23 2
+vertex 20 7 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 38
+vertex 20 7 38
+vertex 20 23 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6 7 38
+vertex 20 23 38
+vertex 6 23 38
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 2
+vertex 28 7 32
+vertex 28 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 2
+vertex 28 23 32
+vertex 28 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 42 7 2
+vertex 42 23 2
+vertex 42 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 42 7 2
+vertex 42 23 32
+vertex 42 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 2
+vertex 42 7 2
+vertex 42 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 2
+vertex 42 7 32
+vertex 28 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 23 2
+vertex 28 23 32
+vertex 42 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 23 2
+vertex 42 23 32
+vertex 42 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 2
+vertex 28 23 2
+vertex 42 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 2
+vertex 42 23 2
+vertex 42 7 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 32
+vertex 42 7 32
+vertex 42 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 28 7 32
+vertex 42 23 32
+vertex 28 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 2
+vertex 50 7 32
+vertex 50 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 2
+vertex 50 23 32
+vertex 50 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 64 7 2
+vertex 64 23 2
+vertex 64 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 64 7 2
+vertex 64 23 32
+vertex 64 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 2
+vertex 64 7 2
+vertex 64 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 2
+vertex 64 7 32
+vertex 50 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 23 2
+vertex 50 23 32
+vertex 64 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 23 2
+vertex 64 23 32
+vertex 64 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 2
+vertex 50 23 2
+vertex 64 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 2
+vertex 64 23 2
+vertex 64 7 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 32
+vertex 64 7 32
+vertex 64 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 50 7 32
+vertex 64 23 32
+vertex 50 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 2
+vertex 72 7 32
+vertex 72 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 2
+vertex 72 23 32
+vertex 72 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 86 7 2
+vertex 86 23 2
+vertex 86 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 86 7 2
+vertex 86 23 32
+vertex 86 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 2
+vertex 86 7 2
+vertex 86 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 2
+vertex 86 7 32
+vertex 72 7 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 23 2
+vertex 72 23 32
+vertex 86 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 23 2
+vertex 86 23 32
+vertex 86 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 2
+vertex 72 23 2
+vertex 86 23 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 2
+vertex 86 23 2
+vertex 86 7 2
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 32
+vertex 86 7 32
+vertex 86 23 32
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 72 7 32
+vertex 86 23 32
+vertex 72 23 32
+endloop
+endfacet
+endsolid weeks
+```
 
-**Concepts & Techniques**
-- K-Means Clustering.
-- Principal Component Analysis (PCA).
-- Elbow Method.
-- Feature Scaling.
-- Model Persistence using Joblib and Pickle.
+## 🛠️ Tools
 
-**Mini Project — Iris Flower Clustering**
+<div align="center">
 
-- Applying K-Means clustering with K = 3.
-- Visualizing flower clusters.
-- Comparing cluster assignments with actual Iris labels.
-- Reducing dimensions using PCA.
-- Analyzing explained variance.
+![Tools](https://skillicons.dev/icons?i=python,sklearn,vscode,git,github&theme=dark)
 
-[📁 Explore Week 3 →](./Week-3/)
+</div>
 
----
+## 📊 GitHub Activity
 
-### 🔹 Week 04 — Model Evaluation & Optimization
+<div align="center">
 
-**Developing reliable ML workflows and improving model performance.**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aryaman1024&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryaman1024&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-**Concepts & Techniques**
-- Cross-Validation.
-- GridSearchCV.
-- Support Vector Machine (SVM).
-- Model Saving and Loading using Joblib.
-- Predictions on New Data.
+<img src="https://streak-stats.demolab.com?user=Aryaman1024&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-**Major Project — Customer Segmentation Using K-Means**
+</div>
 
-**Objective:** Identify meaningful customer groups based on annual income and spending behaviour.
+## 🌱 What’s Next
 
-**Implementation Pipeline**
-
-1. Dataset Loading and Exploration.
-2. Exploratory Data Analysis (EDA).
-3. Data Preprocessing and Feature Scaling.
-4. Optimal Cluster Selection using Elbow Method.
-5. K-Means Model Training.
-6. Cluster Evaluation using Silhouette Score.
-7. Customer Segment Visualization.
-8. Saving the Trained Model.
-
-**Practice Set:** Cross-validation, SVM hyperparameter optimization, model persistence and new-data predictions.
-
-[📁 Explore Week 4 →](./Week-4/)
-
----
-
-## 🛠️ Technologies & Tools
-
-**Programming Language**
-
-![Python](https://skillicons.dev/icons?i=python)
-
-**Libraries & Frameworks**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**Development & Version Control**
-
-![Jupyter](https://skillicons.dev/icons?i=jupyter)
-![VS Code](https://skillicons.dev/icons?i=vscode)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-
----
-
-## 🧠 Skills & Concepts
-
-| Area | Skills |
-|---|---|
-| Programming | Python |
-| Data Analysis | NumPy, Pandas |
-| Data Visualization | Matplotlib, Seaborn |
-| Preprocessing | Cleaning, Encoding, Scaling |
-| Supervised Learning | Regression, Classification |
-| Unsupervised Learning | K-Means Clustering |
-| Dimensionality Reduction | PCA |
-| Model Evaluation | MSE, R², Cross-Validation, Silhouette Score |
-| Optimization | GridSearchCV |
-| Model Persistence | Joblib, Pickle |
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryaman1024&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryaman1024&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Aryaman1024&theme=tokyonight&hide_border=true)
-
----
-
-## 🎯 My Learning Philosophy
-
-I believe that the best way to understand technology is by building with it.
-
-My focus is on:
-- Strengthening programming and analytical skills.
-- Understanding the mathematics and logic behind ML algorithms.
-- Implementing concepts through practical coding.
-- Exploring datasets and identifying meaningful patterns.
-- Improving problem-solving and development skills.
-- Building projects that solve practical problems.
-
----
-
-## 🌱 What's Next?
-
-Continuously exploring new areas of Artificial Intelligence, Machine Learning, Deep Learning, and Data Science while developing more practical projects and improving my technical skills.
+Deeper work in AI, Machine Learning, Deep Learning and Data Science through more practical projects.
 
 ---
 
 <div align="center">
 
 ### ✨ Explore • Learn • Build • Innovate
-
-**Thanks for visiting my repository!**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Aryaman1024&label=Repository%20Visitors&color=blueviolet&style=flat-square)
 
