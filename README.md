@@ -1,200 +1,219 @@
 # 🤖 Machine Learning & AI
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=false&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Turning+Data+into+Insights;Learning+by+Building+%26+Experimenting)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+---
 
 ## 👨‍💻 About This Repository
 
 Welcome to my **Machine Learning & AI Repository!**
 
-This repository is a collection of my hands-on implementations, coding practice, experiments, and machine learning projects built while exploring the field of Artificial Intelligence and Data Science.
+This repository showcases my hands-on implementations, coding practice, experiments, and practical projects in Artificial Intelligence, Machine Learning, and Data Science.
 
-Here, I document my learning journey through practical applications of Machine Learning algorithms, data analysis, model development, and real-world problem-solving.
+My approach is simple: **Learn the concepts, implement the algorithms, experiment with data, and build practical solutions.**
 
-My focus is on understanding concepts through implementation rather than just theoretical learning.
+Here you'll find my exploration of machine learning algorithms, data preprocessing techniques, predictive models, clustering methods, and complete ML workflows.
 
-## 🎯 What I'm Exploring
+---
 
-- Python Programming for Machine Learning.
-- Data Cleaning and Preprocessing.
-- Exploratory Data Analysis (EDA).
-- Supervised and Unsupervised Learning.
-- Regression and Classification Algorithms.
-- Clustering Techniques.
-- Dimensionality Reduction.
-- Model Evaluation and Optimization.
-- Building End-to-End Machine Learning Pipelines.
+## 🧭 Repository Navigation
 
-## 📚 Projects & Practice
+| Section | Description |
+|---|---|
+| [Week 1](./Week-1/) | ML Fundamentals & Data Preprocessing |
+| [Week 2](./Week-2/) | Regression & Classification |
+| [Week 3](./Week-3/) | Unsupervised Learning & PCA |
+| [Week 4](./Week-4/) | Model Evaluation & Optimization |
 
-### 📌 Week 1 – ML Fundamentals & Data Preprocessing
+---
 
-**Focus:** Understanding Machine Learning and preparing datasets.
+## 🚀 Projects & Practical Implementations
 
-**Topics Covered:**
+### 🔹 Week 01 — ML Fundamentals & Data Preprocessing
 
+**Exploring the foundations of Machine Learning and preparing raw datasets for analysis.**
+
+**Concepts & Techniques**
 - Introduction to Machine Learning.
 - Supervised, Unsupervised and Reinforcement Learning.
-- Data Loading and Exploration using Pandas.
+- Data Cleaning and Preprocessing.
 - Handling Missing Values.
 - Label Encoding and One-Hot Encoding.
 - Feature Scaling and Train-Test Split.
 
-**Mini Project: Titanic Survival – Data Cleaning**
+**Mini Project — Titanic Survival Data Cleaning**
 
+- Cleaning and preprocessing the Titanic dataset.
 - Handling missing values.
-- Encoding categorical features.
-- Visualizing age distribution.
-- Exporting the cleaned dataset.
+- Encoding categorical variables.
+- Exploring and visualizing data.
+- Exporting the processed dataset.
 
-**Practice:** Pandas, dataset exploration and data preprocessing.
+[📁 Explore Week 1 →](./Week-1/)
 
 ---
 
-### 📌 Week 2 – Regression & Classification
+### 🔹 Week 02 — Regression & Classification
 
-**Focus:** Building and evaluating supervised learning models.
+**Building predictive models and understanding supervised learning algorithms.**
 
-**Topics Covered:**
-
+**Algorithms Explored**
 - Linear Regression.
 - Logistic Regression.
 - Decision Tree Classifier.
 - Random Forest.
 - K-Nearest Neighbors (KNN).
-- MSE, R² Score and Confusion Matrix.
 
-**Mini Project: House Price Prediction**
+**Mini Project — House Price Prediction**
 
 - Building a Linear Regression model.
+- Training the model using available features.
 - Predicting house prices.
-- Evaluating model performance using R² Score.
+- Evaluating performance using MSE and R² Score.
 - Comparing actual and predicted values.
 
-**Practice:** Classification models, confusion matrix, accuracy evaluation and hyperparameter tuning.
+**Additional Practice:** Classification, confusion matrix, model accuracy and hyperparameter tuning.
+
+[📁 Explore Week 2 →](./Week-2/)
 
 ---
 
-### 📌 Week 3 – Unsupervised Learning & Dimensionality Reduction
+### 🔹 Week 03 — Unsupervised Learning & Dimensionality Reduction
 
-**Focus:** Discovering patterns and grouping data without labelled outputs.
+**Discovering hidden patterns in data using clustering and dimensionality reduction.**
 
-**Topics Covered:**
-
+**Concepts & Techniques**
 - K-Means Clustering.
 - Principal Component Analysis (PCA).
 - Elbow Method.
 - Feature Scaling.
-- Model Saving and Loading using Joblib and Pickle.
+- Model Persistence using Joblib and Pickle.
 
-**Mini Project: Iris Flower Clustering**
+**Mini Project — Iris Flower Clustering**
 
-- Applying K-Means with K = 3.
-- Visualizing Iris flower clusters.
-- Comparing predicted clusters with actual Iris labels.
-- Applying PCA to reduce data to 2 dimensions.
-- Analyzing explained variance ratio.
+- Applying K-Means clustering with K = 3.
+- Visualizing flower clusters.
+- Comparing cluster assignments with actual Iris labels.
+- Reducing dimensions using PCA.
+- Analyzing explained variance.
 
-**Practice:** Clustering, PCA and data visualization.
+[📁 Explore Week 3 →](./Week-3/)
 
 ---
 
-### 📌 Week 4 – Model Evaluation & Optimization
+### 🔹 Week 04 — Model Evaluation & Optimization
 
-**Focus:** Improving model performance and building a complete ML pipeline.
+**Developing reliable ML workflows and improving model performance.**
 
-**Topics Covered:**
-
+**Concepts & Techniques**
 - Cross-Validation.
 - GridSearchCV.
 - Support Vector Machine (SVM).
-- Model Persistence using Joblib.
+- Model Saving and Loading using Joblib.
 - Predictions on New Data.
 
-**Major Project: Customer Segmentation Using K-Means Clustering**
+**Major Project — Customer Segmentation Using K-Means**
 
-**Objective:** Group customers into meaningful segments based on their income and spending behaviour.
+**Objective:** Identify meaningful customer groups based on annual income and spending behaviour.
 
-**Implementation:**
+**Implementation Pipeline**
 
-- Dataset Loading and Exploratory Data Analysis.
-- Data Preprocessing and Feature Scaling.
-- Finding Optimal Clusters using the Elbow Method.
-- Training the K-Means Model.
-- Evaluating Clustering using Silhouette Score.
-- Visualizing Customer Segments.
-- Saving the Trained Model.
+1. Dataset Loading and Exploration.
+2. Exploratory Data Analysis (EDA).
+3. Data Preprocessing and Feature Scaling.
+4. Optimal Cluster Selection using Elbow Method.
+5. K-Means Model Training.
+6. Cluster Evaluation using Silhouette Score.
+7. Customer Segment Visualization.
+8. Saving the Trained Model.
 
-**Practice:** Cross-validation, SVM hyperparameter optimization, model saving/loading and predictions.
+**Practice Set:** Cross-validation, SVM hyperparameter optimization, model persistence and new-data predictions.
 
----
-
-## 🛠️ Tech Stack & Tools
-
-| Category           | Technologies                             |
-| ------------------ | ---------------------------------------- |
-| Programming        | Python                                   |
-| Data Analysis      | NumPy, Pandas                            |
-| Visualization      | Matplotlib, Seaborn                      |
-| Machine Learning   | Scikit-learn                             |
-| Algorithms         | Regression, Classification, K-Means, SVM |
-| Model Optimization | Cross-Validation, GridSearchCV           |
-| Model Persistence  | Joblib, Pickle                           |
-| Development Tools  | Jupyter Notebook, Google Colab, VS Code  |
-| Version Control    | Git & GitHub                             |
-
-## 📂 Repository Structure
-
-```text
-Machine-Learning-and-AI/
-│
-├── Week-1/
-│   ├── Assignments
-│   ├── Practice Set
-│   └── Mini Project
-│
-├── Week-2/
-│   ├── Assignments
-│   ├── Practice Set
-│   └── Mini Project
-│
-├── Week-3/
-│   ├── Assignments
-│   ├── Practice Set
-│   └── Mini Project
-│
-├── Week-4/
-│   ├── Major Project
-│   ├── Practice Set
-│   ├── Dataset
-│   ├── Models
-│   └── Documentation
-│
-└── README.md
-```
-
-## 📈 Skills I'm Developing
-
-- Python Programming.
-- Data Analysis and Visualization.
-- Data Preprocessing and Feature Engineering.
-- Machine Learning Algorithms.
-- Regression and Classification.
-- Clustering and Dimensionality Reduction.
-- Model Evaluation and Optimization.
-- Practical Problem Solving.
-
-## 🌱 My Approach
-
-I believe in learning by building. My approach is to understand the fundamentals, implement algorithms, experiment with datasets, analyze results, and continuously improve my practical skills.
-
-This repository will continue to evolve as I explore new concepts, work on more projects, and expand my knowledge of Artificial Intelligence and Machine Learning.
+[📁 Explore Week 4 →](./Week-4/)
 
 ---
 
-\<p align="center">   \*\*Learning • Building • Experimenting • Improving\*\* \</p>
+## 🛠️ Technologies & Tools
 
-\<p align="center">   ⭐ Thanks for visiting my repository! \</p>
+**Programming Language**
 
+![Python](https://skillicons.dev/icons?i=python)
+
+**Libraries & Frameworks**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Development & Version Control**
+
+![Jupyter](https://skillicons.dev/icons?i=jupyter)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+
+---
+
+## 🧠 Skills & Concepts
+
+| Area | Skills |
+|---|---|
+| Programming | Python |
+| Data Analysis | NumPy, Pandas |
+| Data Visualization | Matplotlib, Seaborn |
+| Preprocessing | Cleaning, Encoding, Scaling |
+| Supervised Learning | Regression, Classification |
+| Unsupervised Learning | K-Means Clustering |
+| Dimensionality Reduction | PCA |
+| Model Evaluation | MSE, R², Cross-Validation, Silhouette Score |
+| Optimization | GridSearchCV |
+| Model Persistence | Joblib, Pickle |
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryaman1024&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryaman1024&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Aryaman1024&theme=tokyonight&hide_border=true)
+
+---
+
+## 🎯 My Learning Philosophy
+
+I believe that the best way to understand technology is by building with it.
+
+My focus is on:
+- Strengthening programming and analytical skills.
+- Understanding the mathematics and logic behind ML algorithms.
+- Implementing concepts through practical coding.
+- Exploring datasets and identifying meaningful patterns.
+- Improving problem-solving and development skills.
+- Building projects that solve practical problems.
+
+---
+
+## 🌱 What's Next?
+
+Continuously exploring new areas of Artificial Intelligence, Machine Learning, Deep Learning, and Data Science while developing more practical projects and improving my technical skills.
+
+---
+
+<div align="center">
+
+### ✨ Explore • Learn • Build • Innovate
+
+**Thanks for visiting my repository!**
+
+![Profile Views](https://komarev.com/ghpvc/?username=Aryaman1024&label=Repository%20Visitors&color=blueviolet&style=flat-square)
+
+</div>
