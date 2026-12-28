@@ -1,0 +1,20 @@
+RUN VERIFICATION (2026-12-28)
+
+Command: python customer_segmentation.py
+Status: PASS
+- Dataset loaded: 200 rows x 5 columns
+- Missing values in source columns: 0
+- Silhouette scores (K=2..7): 0.446, 0.548, 0.581, 0.503, 0.441, 0.429
+- Selected K: 4
+- Generated customer_segments.csv, customer_segments.png, silhouette_scores.png
+- Saved customer_segmentation.joblib
+
+Command: python practice_set.py
+Status: PASS
+- 5-fold mean CV accuracy: 0.9714
+- Best SVM parameters: C=0.1, gamma=scale, kernel=linear
+- Held-out test accuracy: 0.9825
+- Saved and reloaded best_svm_model.joblib
+- Predictions from reloaded model matched displayed sample labels [0, 1, 0]
+
+Note: Breast Cancer Wisconsin dataset is used only as a standard binary-classification example for the SVM practice questions. The major project CSV is synthetic Mall Customers-style demonstration data, not the original Kaggle dataset.

@@ -1,94 +1,39 @@
-# Week 4 – Machine Learning Pipeline
+# Week 4 – Model Evaluation & Optimization + Major ML Project
 
-## Overview
-This repository contains the Week 4 Machine Learning assignment, covering a complete Machine Learning pipeline and practical exercises using Python and Scikit-learn.
+## Included work
+1. **Major project:** Customer Segmentation using K-Means clustering.
+2. **Practice set:** 5-fold `cross_val_score`, SVM `GridSearchCV`, Joblib model saving/loading, and prediction on unseen records.
 
-## Major Project: Customer Segmentation Using K-Means Clustering
+## Dataset note
+`data/mall_customers.csv` is a clearly labelled **synthetic, Mall Customers-style sample dataset** created for a reproducible demonstration. It is not the original Kaggle dataset. Replace it with the authorized Kaggle Mall Customer Segmentation dataset to reproduce results on the real source data. Keep the five column names used by the script (or update the feature/column references).
 
-### Objective
-To group customers into different segments based on their Annual Income and Spending Score using the K-Means Clustering algorithm.
-
-### Technologies Used
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Joblib
-
-### Project Workflow
-1. Data Collection and Loading
-2. Exploratory Data Analysis (EDA)
-3. Data Preprocessing
-4. Feature Selection and Scaling
-5. Finding Optimal Clusters using Elbow Method
-6. Model Training using K-Means
-7. Model Evaluation using Silhouette Score
-8. Customer Segmentation Visualization
-9. Saving the Trained Model
-
-## Practice Set
-
-The following machine learning exercises are included:
-
-1. Implementing Cross-Validation.
-2. Hyperparameter Tuning using GridSearchCV with SVM.
-3. Saving and Loading Machine Learning Models using Joblib.
-4. Making Predictions on New Data using a Saved Model.
-
-## Project Structure
-
-```text
-Week-4/
-│
-├── customer_segmentation.py
-├── practice_set.py
-├── mall_customers.csv
-├── requirements.txt
-├── REPORT.md
-├── PRESENTATION_OUTLINE.md
-├── README.md
-│
-├── models/
-├── outputs/
-└── RUN_LOG.txt
-```
-
-## Installation
-
-Install the required Python libraries:
-
+## Setup
+Python 3.10+ is recommended. From this folder run:
 ```bash
 pip install -r requirements.txt
-```
-
-## How to Run
-
-Run the Major Project:
-
-```bash
 python customer_segmentation.py
-```
-
-Run the Practice Set:
-
-```bash
 python practice_set.py
 ```
 
-## Results
+## Major project workflow
+- Load and inspect customer records.
+- Remove duplicate rows and rows missing the selected features.
+- Standardize annual income and spending score.
+- Compare K=2 through K=7 with silhouette score and select the best-scoring K.
+- Train K-Means, assign cluster IDs, and interpret segments by average spending score.
+- Export labelled CSV, two plots, and a reusable Joblib artifact containing scaler + model.
 
-- Customer segmentation performed using K-Means Clustering.
-- Optimal cluster selection using the Elbow Method.
-- Model evaluated using Silhouette Score.
-- SVM model optimized using GridSearchCV.
-- Cross-validation performed to evaluate model performance.
-- Model saved and loaded using Joblib.
-- Predictions generated on new data.
+## Practice set mapping
+- Q1: `cross_val_score(..., cv=5, scoring="accuracy")`
+- Q2: `GridSearchCV` tunes SVM C, kernel, and gamma. Scaling is inside a Pipeline to avoid data leakage during cross-validation.
+- Q3: `joblib.dump()` saves the fitted best estimator.
+- Q4: `joblib.load()` reloads it and predicts three unseen test rows.
 
-## Conclusion
+## Outputs
+- `outputs/customer_segments.csv` – customer records with cluster and segment labels
+- `outputs/customer_segments.png` – cluster visualization
+- `outputs/silhouette_scores.png` – K selection comparison
+- `models/customer_segmentation.joblib` – fitted scaler and K-Means model
+- `models/best_svm_model.joblib` – tuned SVM pipeline
 
-This assignment provided practical experience in building a complete Machine Learning pipeline, performing clustering, evaluating models, tuning hyperparameters, and deploying saved models for predictions.
-
-**Status:** Completed – Week 4 Machine Learning Assignment.
+**Important:** This is an educational demonstration, not a production customer analytics or credit/health decision system. Cluster names are descriptive labels based on spending-score averages, not ground-truth categories.
