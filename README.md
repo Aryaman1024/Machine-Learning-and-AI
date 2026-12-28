@@ -1,10 +1,7 @@
 # 🤖 Machine Learning & AI
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Artificial%20Intelligence-blueviolet?style=for-the-badge](https://img.shields.io/badge/Domain-Artificial%20Intelligence-blueviolet?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Language-Python-blue?style=for-the-badge](https://img.shields.io/badge/Language-Python-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Machine%20Learning-success?style=for-the-badge](https://img.shields.io/badge/Focus-Machine%20Learning-success?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-AI-blueviolet?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-AI-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-Python-blue?style=for-the-badge](https://img.shields.io/badge/Language-Python-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Machine%20Learning-success?style=for-the-badge](https://img.shields.io/badge/Focus-Machine%20Learning-success?style=for-the-badge)" /> \</p>
+
 
 ## 👨‍💻 About This Repository
 
